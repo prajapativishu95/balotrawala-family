@@ -213,7 +213,7 @@ h2.title{font-size:clamp(40px,11vw,54px);text-align:center;color:var(--deep);lin
     <div class="timeline">
       <div class="event reveal"><p class="when">Monday · 28th December 2026 @ 6.00 PM</p><h3>Nikah — Mohammed Taz Hasan &amp; Aaysha</h3><p>The celebrations begin with the first Nikah, Insha Allah.</p></div>
       <div class="event reveal"><p class="when">Tuesday · 29th December 2026 @ 6.00 PM</p><h3>Nikah — Mohammed Sameer &amp; Aafreen</h3><p>The second evening of blessings and togetherness.</p></div>
-      <div class="event reveal"><p class="when">Wednesday · 30th December 2026 @ 6.00 PM</p><h3>Nikah — Five Couples</h3><p>Tanjila (Tanju) &amp; Mohammed Rizwan · Ifra &amp; Mohammed Afzal · Nusrat &amp; Mohammed Amaan · Norin &amp; Mohammed Moin · Aaysha &amp; Mohammed Aavesh</p></div>
+      <div class="event reveal"><p class="when">Wednesday · 30th December 2026 @ 6.00 PM</p><h3>Nikah — Five Couples</h3><p>Nusrat &amp; Mohammed Amaan · Ifra &amp; Mohammed Afzal · Tanjila (Tanju) &amp; Mohammed Rizwan · Norin &amp; Mohammed Moin · Aaysha &amp; Mohammed Aavesh</p></div>
       <div class="event reveal"><p class="when">Wednesday · 30th December 2026 @ 7.00 PM</p><h3>Dawat-e-Aam</h3><p>A grand feast for all our beloved guests — please join us.</p></div>
     </div>
   </section>
@@ -245,11 +245,11 @@ h2.title{font-size:clamp(40px,11vw,54px);text-align:center;color:var(--deep);lin
   <div class="day-head reveal"><p class="date-big">Wednesday · 30 December 2026</p><h2 class="script">Five Nikah, One Grand Evening</h2><div class="divider"><span>✦</span></div></div>
   <div class="couples">
     <article class="couple t3 reveal">
-      <div class="mono">T·R</div><p class="couple-no">Couple Three</p>
-      <p class="inviter"><span class="inviter-name">Mr. Haji Mohammed S/o. Late Mohammed Ibrahim ji Balotrawala</span><span class="solicit">Solicit your gracious presence &amp; blessings on the auspicious ceremony of the Nikah of their beloved Daughter</span></p>
-      <h3 class="names script">Tanjila (Tanju)</h3><p class="parent">(D/o. Mr. Haji Mohammed Balotrawala)</p>
+      <div class="mono">N·A</div><p class="couple-no">Couple Three</p>
+      <p class="inviter"><span class="inviter-name">Mr. Mohammed Umar S/o. Late Mohammed Sharif ji Balotrawala</span><span class="solicit">Solicit your gracious presence &amp; blessings on the auspicious ceremony of the Nikah of their beloved Daughter</span></p>
+      <h3 class="names script">Nusrat</h3><p class="parent">(D/o. Mr. Mohammed Umar Balotrawala)</p>
       <div class="weds"><em class="script">weds</em><span class="heart">♥</span></div>
-      <h3 class="names script">Mohammed Rizwan</h3><p class="parent">(S/o. Mr. Mohammed Sharif Ji Biramiwala)</p>
+      <h3 class="names script">Mohammed Amaan</h3><p class="parent">(S/o. Mr. Haji Mohammed Ji Hussainji Musaji)</p>
       <span class="nikah-pill"><b>-: Nikah Insha Allah :-</b><br>On Wednesday, 30th December 2026 @ 6.00 PM</span>
     </article>
     <article class="couple t4 reveal">
@@ -261,11 +261,11 @@ h2.title{font-size:clamp(40px,11vw,54px);text-align:center;color:var(--deep);lin
       <span class="nikah-pill"><b>-: Nikah Insha Allah :-</b><br>On Wednesday, 30th December 2026 @ 6.00 PM</span>
     </article>
     <article class="couple t5 reveal">
-      <div class="mono">N·A</div><p class="couple-no">Couple Five</p>
-      <p class="inviter"><span class="inviter-name">Mr. Mohammed Umar S/o. Late Mohammed Sharif ji Balotrawala</span><span class="solicit">Solicit your gracious presence &amp; blessings on the auspicious ceremony of the Nikah of their beloved Daughter</span></p>
-      <h3 class="names script">Nusrat</h3><p class="parent">(D/o. Mr. Mohammed Umar Balotrawala)</p>
+      <div class="mono">T·R</div><p class="couple-no">Couple Five</p>
+      <p class="inviter"><span class="inviter-name">Mr. Haji Mohammed S/o. Late Mohammed Ibrahim ji Balotrawala</span><span class="solicit">Solicit your gracious presence &amp; blessings on the auspicious ceremony of the Nikah of their beloved Daughter</span></p>
+      <h3 class="names script">Tanjila (Tanju)</h3><p class="parent">(D/o. Mr. Haji Mohammed Balotrawala)</p>
       <div class="weds"><em class="script">weds</em><span class="heart">♥</span></div>
-      <h3 class="names script">Mohammed Amaan</h3><p class="parent">(S/o. Mr. Haji Mohammed Ji Hussainji Musaji)</p>
+      <h3 class="names script">Mohammed Rizwan</h3><p class="parent">(S/o. Mr. Mohammed Sharif Ji Biramiwala)</p>
       <span class="nikah-pill"><b>-: Nikah Insha Allah :-</b><br>On Wednesday, 30th December 2026 @ 6.00 PM</span>
     </article>
     <article class="couple t6 reveal">
@@ -393,13 +393,5 @@ h2.title{font-size:clamp(40px,11vw,54px);text-align:center;color:var(--deep);lin
   });
 })();
 </script>
-
-<button id="shareInviteBtn" style="position:fixed;right:14px;bottom:74px;z-index:9999;background:linear-gradient(135deg,#7a1f2b,#a83246);color:#fff;border:1px solid #d4af37;border-radius:999px;padding:10px 18px;font-family:Georgia,serif;font-size:15px;box-shadow:0 4px 16px rgba(0,0,0,.35);cursor:pointer">Share</button>
-<script>
-document.getElementById('shareInviteBtn').addEventListener('click', async function(){
-  var data={title:document.title,text:'Wedding Invitation - Balotrawala Family',url:location.href};
-  try{ if(navigator.share){ await navigator.share(data); } else { await navigator.clipboard.writeText(location.href); this.textContent='Link Copied'; var b=this; setTimeout(function(){b.textContent='Share'},2000);} }catch(e){}
-});
-</script>
-</body>
+<button id="shareInviteBtn" style="position:fixed;right:14px;bottom:74px;z-index:9999;background:linear-gradient(135deg,#7a1f2b,#a83246);color:#fff;border:1px solid #d4af37;border-radius:999px;padding:10px 18px;font-family:Georgia,serif;font-size:15px;box-shadow:0 4px 16px rgba(0,0,0,.35);cursor:pointer">Share</button><script>document.getElementById('shareInviteBtn').addEventListener('click',async function(){var d={title:document.title,text:'Wedding Invitation - Balotrawala Family',url:location.href};try{if(navigator.share){await navigator.share(d)}else{await navigator.clipboard.writeText(location.href);this.textContent='Link Copied';var b=this;setTimeout(function(){b.textContent='Share'},2000)}}catch(e){}});</script></body>
 </html>
